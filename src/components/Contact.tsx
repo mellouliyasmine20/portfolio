@@ -50,7 +50,7 @@ export default function Contact() {
     </div>
   )
   const links = [
-    { Icon: Mail, label: profile.email, href: `mailto:${profile.email}` },
+    { Icon: Mail, label: profile.email, href: `https://mail.google.com/mail/?view=cm&to=${profile.email}` },
     { Icon: Linkedin, label: 'LinkedIn', href: `https://${profile.linkedin.replace(/^https?:\/\//, '')}` },
     { Icon: Github, label: 'GitHub · mellouliyasmine20', href: profile.github },
   ]

@@ -11,7 +11,7 @@ const chips = [
 const socials = [
   { href: profile.github, label: 'GitHub', Icon: Github },
   { href: profile.linkedin.startsWith('http') ? profile.linkedin : `https://${profile.linkedin}`, label: 'LinkedIn', Icon: Linkedin },
-  { href: `mailto:${profile.email}`, label: 'Email', Icon: Mail },
+  { href: `https://mail.google.com/mail/?view=cm&to=${profile.email}`, label: 'Email', Icon: Mail },
 ]
 
 export default function Hero() {
